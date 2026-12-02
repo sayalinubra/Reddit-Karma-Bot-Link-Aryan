@@ -1,0 +1,792 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: Reddit Radar
+    - navigation [ref=e5]:
+      - button "Inbox 200" [ref=e6] [cursor=pointer]
+      - button "In queue 0" [ref=e7] [cursor=pointer]
+      - button "Acted 0" [ref=e8] [cursor=pointer]
+      - button "Ignored 0" [ref=e9] [cursor=pointer]
+      - button "All 200" [ref=e10] [cursor=pointer]
+      - button "Settings" [ref=e11] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]: RSS · catching up (11 left)
+      - button "Refresh" [ref=e16] [cursor=pointer]
+      - button "🔕 Alerts off" [ref=e17] [cursor=pointer]
+  - generic [ref=e18]:
+    - generic [ref=e19]:
+      - searchbox "Search title, body, author…" [ref=e20]
+      - combobox "Posted within" [ref=e21]:
+        - option "Any time" [selected]
+        - option "Last 1h"
+        - option "Last 6h"
+        - option "Last 24h"
+        - option "Last 3 days"
+        - option "Last 7 days"
+      - combobox "Sort" [ref=e22]:
+        - option "Newest first" [selected]
+        - option "Hot (engagement / age)"
+        - option "Most comments"
+        - option "Most upvotes (needs API)" [disabled]
+        - option "Latest comment activity"
+        - option "Oldest first"
+        - option "Recently triaged"
+      - generic [ref=e23]:
+        - text: Min 💬
+        - spinbutton "Min 💬" [ref=e24]
+      - button "Reset" [ref=e25] [cursor=pointer]
+    - generic [ref=e26]:
+      - button "All subreddits" [ref=e27] [cursor=pointer]
+      - button "r/BhartiyaStockMarket" [ref=e28] [cursor=pointer]
+      - button "r/DalalStreetTalks" [ref=e29] [cursor=pointer]
+      - button "r/IndiaAlgoTrading" [ref=e30] [cursor=pointer]
+      - button "r/IndianStockMarket" [ref=e31] [cursor=pointer]
+      - button "r/IndianStocks" [ref=e32] [cursor=pointer]
+      - button "r/IndianStreetBets" [ref=e33] [cursor=pointer]
+      - button "r/IndianTradingBets" [ref=e34] [cursor=pointer]
+      - button "r/IndiaOptionsSelling" [ref=e35] [cursor=pointer]
+      - button "r/IndiaStockMarket" [ref=e36] [cursor=pointer]
+      - button "r/IndiaStreetBets" [ref=e37] [cursor=pointer]
+      - button "r/NSEbets" [ref=e38] [cursor=pointer]
+      - button "r/NSEBetsIndia" [ref=e39] [cursor=pointer]
+    - generic [ref=e40]:
+      - generic [ref=e41]: 200 posts
+      - generic [ref=e42]: "keys: j/k move · o open · q queue · a acted · i ignore · u undo"
+    - list [ref=e43]:
+      - listitem [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: r/DalalStreetTalks
+          - generic "9/25/2026, 1:10:49 PM" [ref=e47]: 40m ago
+          - generic [ref=e48]: u/Gr8godz
+        - link "Stock Market Vs FD" [ref=e49] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wpq5dy/stock_market_vs_fd/
+        - generic "Click to expand" [ref=e50] [cursor=pointer]: "A rather humbling reality check for equity investors. Nifty returns: • 5 years: +28% → ~5.1% CAGR • 3 years: +16% → ~5.1% CAGR • 2 years: −13% → ~−6.7% CAGR All that while investors have endured volatility, uncertainty, endless analysis and, at times, a spectacular amount of mental stress. Meanwhile, during this period, an FD yielding around 7-8% p.a. simple interest could quietly compound/payout without the daily emotional roller coaster. The point isn't that FD is “better” than equity. The point is simpler: Risk and return don't always arrive together over every time horizon. Sometimes the humble FD deserves a little respect. 😅"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e52]: 💬 0 seen
+        - generic [ref=e53]:
+          - link "Open ↗" [ref=e54] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wpq5dy/stock_market_vs_fd/
+          - button "Queue" [ref=e55] [cursor=pointer]
+          - button "Acted" [ref=e56] [cursor=pointer]
+          - button "Ignore" [ref=e57] [cursor=pointer]
+      - listitem [ref=e58]:
+        - generic [ref=e59]:
+          - generic [ref=e60]: r/BhartiyaStockMarket
+          - generic "9/25/2026, 9:25:08 AM" [ref=e61]: 4h ago
+          - generic [ref=e62]: u/Time-Alternative-964
+        - 'link "Welspun Corp: Largest-Ever Order for HFIW Pipes in Company''s History, ~₹4,000 Cr to be Supplied from its USA Manufacturing Facility!(i.redd.it)" [ref=e63] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wpmbdm/welspun_corp_largestever_order_for_hfiw_pipes_in/
+        - generic "Click to expand" [ref=e64] [cursor=pointer]: https://x.com/AimInvestments/status/2103322840053473609
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e66]: 💬 0 seen
+        - generic [ref=e67]:
+          - link "Open ↗" [ref=e68] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wpmbdm/welspun_corp_largestever_order_for_hfiw_pipes_in/
+          - button "Queue" [ref=e69] [cursor=pointer]
+          - button "Acted" [ref=e70] [cursor=pointer]
+          - button "Ignore" [ref=e71] [cursor=pointer]
+      - listitem [ref=e72]:
+        - generic [ref=e73]:
+          - generic [ref=e74]: r/BhartiyaStockMarket
+          - generic "9/25/2026, 9:18:47 AM" [ref=e75]: 4h ago
+          - generic [ref=e76]: u/Time-Alternative-964
+        - link "Chris Wood of Jefferies makes one change in the India long-only equity portfolio Investment in ABB India will be removed & replaced by an investment in power equipment maker Hitachi Energy India. Chris Wood's India long only portfolio 👇(i.redd.it)" [ref=e77] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wpm74c/chris_wood_of_jefferies_makes_one_change_in_the/
+        - generic "Click to expand" [ref=e78] [cursor=pointer]: https://x.com/nimeshscnbc/status/2103283362865819918
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e80]: 💬 0 seen
+        - generic [ref=e81]:
+          - link "Open ↗" [ref=e82] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wpm74c/chris_wood_of_jefferies_makes_one_change_in_the/
+          - button "Queue" [ref=e83] [cursor=pointer]
+          - button "Acted" [ref=e84] [cursor=pointer]
+          - button "Ignore" [ref=e85] [cursor=pointer]
+      - listitem [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]: r/DalalStreetTalks
+          - generic "9/24/2026, 9:48:07 PM" [ref=e89]: 16h ago
+          - generic [ref=e90]: u/coffeeeweed
+        - link "POLICY BAZAR Bulk (BUY) Deal today by HDFC(i.redd.it)" [ref=e91] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wp6234/policy_bazar_bulk_buy_deal_today_by_hdfc/
+        - generic "Click to expand" [ref=e92] [cursor=pointer]: HDFC Mutual fund bought 25 lakh shares of PB Fintech (policy bazar) today when the stock was down more than 30%, Value of the deal is around 320.60 Crores.
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e94]: 💬 0 seen
+        - generic [ref=e95]:
+          - link "Open ↗" [ref=e96] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wp6234/policy_bazar_bulk_buy_deal_today_by_hdfc/
+          - button "Queue" [ref=e97] [cursor=pointer]
+          - button "Acted" [ref=e98] [cursor=pointer]
+          - button "Ignore" [ref=e99] [cursor=pointer]
+      - listitem [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: r/DalalStreetTalks
+          - generic "9/24/2026, 8:31:22 PM" [ref=e103]: 17h ago
+          - generic [ref=e104]: u/Terrible-Title-3603
+        - link "September Iron Condor Journal — Monthly P&L 📊(i.redd.it)" [ref=e105] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wp40kf/september_iron_condor_journal_monthly_pl/
+        - generic "Click to expand" [ref=e106] [cursor=pointer]: "Finally, the monthly numbers are here. September closed at +₹9,263.95 net P&L, which is around +3.7% on the ₹2.5L capital I was using for this journal. One thing I found interesting: in my last two trades, I only had around ₹1.6L and ₹80k deployed, respectively, and still managed to generate a decent return on the capital I was actually using. The biggest takeaway this month wasn't the P&L though. If you've been following the journal, you'll have noticed that I exited just before major catalyst events multiple times. Doing it once could easily be luck. But doing it three times in the same month, after watching the market and following my predefined rules, I don't think it's just luck. It's experience + following the rules + presence of mind, and probably most importantly, being satisfied with the profit instead of trying to squeeze every last rupee out of the trade. Maybe 3.7% sounds like a rookie number to an option buyer chasing huge returns 😂, but for me, generating that while managing volatility, uncertainty and risk is more important than having a crazy P&L screenshot. Also, I entered the next trade today because I saw a good opportunity. VIX moved sharply higher and NIFTY ended down 1.64%, so in hindsight I probably should've waited a little longer before entering. India VIX also jumped more than 20% today. But that's for the October journal. For this journal, September is officially closed. Whenever I switch to a new expiry/month, I'll consider the previous month complete. Let's see what the next month brings. 👀"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e108]: 💬 0 seen
+        - generic [ref=e109]:
+          - link "Open ↗" [ref=e110] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wp40kf/september_iron_condor_journal_monthly_pl/
+          - button "Queue" [ref=e111] [cursor=pointer]
+          - button "Acted" [ref=e112] [cursor=pointer]
+          - button "Ignore" [ref=e113] [cursor=pointer]
+      - listitem [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: r/BhartiyaStockMarket
+          - generic "9/24/2026, 6:53:35 PM" [ref=e117]: 18h ago
+          - generic [ref=e118]: u/Wise_Bread1288
+        - link "Why Reliance stock is going so low nowadays?" [ref=e119] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wp1jhu/why_reliance_stock_is_going_so_low_nowadays/
+        - generic "Click to expand" [ref=e120] [cursor=pointer]: Hey if anyone knows why reliance industries stock is underperforming nowadays? Can any one explain this to me as i am new in stock market. Explain with logical and technical reasons.
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e122]: 💬 0 seen
+        - generic [ref=e123]:
+          - link "Open ↗" [ref=e124] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wp1jhu/why_reliance_stock_is_going_so_low_nowadays/
+          - button "Queue" [ref=e125] [cursor=pointer]
+          - button "Acted" [ref=e126] [cursor=pointer]
+          - button "Ignore" [ref=e127] [cursor=pointer]
+      - listitem [ref=e128]:
+        - generic [ref=e129]:
+          - generic [ref=e130]: r/BhartiyaStockMarket
+          - generic "9/24/2026, 10:55:43 AM" [ref=e131]: 1d ago
+          - generic [ref=e132]: u/Time-Alternative-964
+        - link "Insurance stocks in free fall after IRDAI consultation paper🔻 IRDAI has released a major consultation paper titled “Recalibrating Economics of Insurance Distribution”, proposing tighter controls on how much insurers can spend on distribution, commissions & customer acquisition!(i.redd.it)" [ref=e133] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wot1ia/insurance_stocks_in_free_fall_after_irdai/
+        - generic "Click to expand" [ref=e134] [cursor=pointer]: Insurance stocks in free fall after IRDAI consultation paper🔻 IRDAI has released a major consultation paper titled “Recalibrating Economics of Insurance Distribution”, proposing tighter controls on how much insurers can spend on distribution, commissions & customer acquisition. The biggest impact of IRDAI’s proposed changes could impact insurance distributors Policybazaar & Turtlemint primarily earn by distributing insurance products & receiving commissions from insurers. If commission caps come down, their take rates & unit economics get hit directly. This is potentially a significant reset of insurance distribution economics. https://x.com/EquityInsightss/status/2102975262770299023
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e136]: 💬 0 seen
+        - generic [ref=e137]:
+          - link "Open ↗" [ref=e138] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wot1ia/insurance_stocks_in_free_fall_after_irdai/
+          - button "Queue" [ref=e139] [cursor=pointer]
+          - button "Acted" [ref=e140] [cursor=pointer]
+          - button "Ignore" [ref=e141] [cursor=pointer]
+      - listitem [ref=e142]:
+        - generic [ref=e143]:
+          - generic [ref=e144]: r/BhartiyaStockMarket
+          - generic "9/24/2026, 7:54:47 AM" [ref=e145]: 1d ago
+          - generic [ref=e146]: u/Time-Alternative-964
+        - link "Macquarie initiates coverage on NSE on the day of its listing Macquarie on NSE Initiate O-P, TP Rs 1965 view NSE, India's largest stock exchange, as “The Dominator”, due to its leading market share and power. Full set of services, technology stack and deep liquidity make NSE the lynchpin of India'(i.redd.it)" [ref=e147] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wopjgg/macquarie_initiates_coverage_on_nse_on_the_day_of/
+        - generic "Click to expand" [ref=e148] [cursor=pointer]: Macquarie initiates coverage on NSE on the day of its listing Macquarie on NSE Initiate O-P, TP Rs 1965 view NSE, India's largest stock exchange, as “The Dominator”, due to its leading market share and power. Full set of services, technology stack and deep liquidity make NSE the lynchpin of India's financialisation. Entrenched network effects, industry-leading profitability and cash, underpin our positive outlook. https://x.com/nimeshscnbc/status/2102937669320003774
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e150]: 💬 0 seen
+        - generic [ref=e151]:
+          - link "Open ↗" [ref=e152] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wopjgg/macquarie_initiates_coverage_on_nse_on_the_day_of/
+          - button "Queue" [ref=e153] [cursor=pointer]
+          - button "Acted" [ref=e154] [cursor=pointer]
+          - button "Ignore" [ref=e155] [cursor=pointer]
+      - listitem [ref=e156]:
+        - generic [ref=e157]:
+          - generic [ref=e158]: r/BhartiyaStockMarket
+          - generic "9/24/2026, 6:46:07 AM" [ref=e159]: 1d ago
+          - generic [ref=e160]: u/Time-Alternative-964
+        - 'link "Macquarie on India Insurance: IRDAI has released its long-awaited consultation paper on commission regulations. Stocks in focus!(i.redd.it)" [ref=e161] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1woo2w9/macquarie_on_india_insurance_irdai_has_released/
+        - generic "Click to expand" [ref=e162] [cursor=pointer]: "Macquarie on India Insurance: IRDAI has released its long-awaited consultation paper on commission regulations. Stocks in focus: PB Fintech: Most exposed given earnings sensitivity to take rates; ~2ppt compression could erode EBITDA by ~25%, all else equal. SBI & SBI Life: Relatively insulated as SBI charges lower commissions; LIC benefits from higher agent limits across product categories. Private banks: Axis & HDFC Bank more exposed than ICICI & Kotak, given higher contribution of insurance fee income to revenue/PBT. NBFCs: Corporate agents such as L&T Finance vulnerable, given credit-life policies’ sizeable contribution to fee income. https://x.com/Nigel\\_\\_DSouza/status/2102924354246025291"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e164]: 💬 0 seen
+        - generic [ref=e165]:
+          - link "Open ↗" [ref=e166] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1woo2w9/macquarie_on_india_insurance_irdai_has_released/
+          - button "Queue" [ref=e167] [cursor=pointer]
+          - button "Acted" [ref=e168] [cursor=pointer]
+          - button "Ignore" [ref=e169] [cursor=pointer]
+      - listitem [ref=e170]:
+        - generic [ref=e171]:
+          - generic [ref=e172]: r/DalalStreetTalks
+          - generic "9/23/2026, 4:25:06 PM" [ref=e173]: 1d ago
+          - generic [ref=e174]: u/the_algo_trader_
+        - 'link "Airtel Africa''s payments IPO: A shareholder cash-out, not a growth injection?" [ref=e175] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wo2ou3/airtel_africas_payments_ipo_a_shareholder_cashout/
+        - generic "Click to expand" [ref=e176] [cursor=pointer]: That Airtel Money filing for a London IPO definitely grabbed attention today. While an IPO for a payments arm sounds big, the key detail for me was that existing shareholders are selling shares, with no new capital being raised by the company itself. This isn't about funding fresh growth initiatives for Airtel Africa, but more about some investors cashing out on a valuable asset. If you're holding Airtel, it's worth thinking about what this signals about the parent company's strategy and capital allocation. What are your thoughts on this move?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e178]: 💬 0 seen
+        - generic [ref=e179]:
+          - link "Open ↗" [ref=e180] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wo2ou3/airtel_africas_payments_ipo_a_shareholder_cashout/
+          - button "Queue" [ref=e181] [cursor=pointer]
+          - button "Acted" [ref=e182] [cursor=pointer]
+          - button "Ignore" [ref=e183] [cursor=pointer]
+      - listitem [ref=e184]:
+        - generic [ref=e185]:
+          - generic [ref=e186]: r/BhartiyaStockMarket
+          - generic "9/23/2026, 3:19:26 PM" [ref=e187]: 1d ago
+          - generic [ref=e188]: u/Due_Committee2481
+        - link "Everything you need to know about IPO Categories and how Allotment actually works (Retail, HNI, QIB)" [ref=e189] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wo1i3l/everything_you_need_to_know_about_ipo_categories/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e191]: 💬 0 seen
+        - generic [ref=e192]:
+          - link "Open ↗" [ref=e193] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wo1i3l/everything_you_need_to_know_about_ipo_categories/
+          - button "Queue" [ref=e194] [cursor=pointer]
+          - button "Acted" [ref=e195] [cursor=pointer]
+          - button "Ignore" [ref=e196] [cursor=pointer]
+      - listitem [ref=e197]:
+        - generic [ref=e198]:
+          - generic [ref=e199]: r/BhartiyaStockMarket
+          - generic "9/23/2026, 11:37:47 AM" [ref=e200]: 2d ago
+          - generic [ref=e201]: u/Smash-Racer
+        - link "NSE launches Market Lens to screen over 2,000 stocks; check key features(zeebiz.com)" [ref=e202] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wnxsmr/nse_launches_market_lens_to_screen_over_2000/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e204]: 💬 0 seen
+        - generic [ref=e205]:
+          - link "Open ↗" [ref=e206] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wnxsmr/nse_launches_market_lens_to_screen_over_2000/
+          - button "Queue" [ref=e207] [cursor=pointer]
+          - button "Acted" [ref=e208] [cursor=pointer]
+          - button "Ignore" [ref=e209] [cursor=pointer]
+      - listitem [ref=e210]:
+        - generic [ref=e211]:
+          - generic [ref=e212]: r/DalalStreetTalks
+          - generic "9/22/2026, 9:49:05 PM" [ref=e213]: 2d ago
+          - generic [ref=e214]: u/Terrible-Title-3603
+        - link "Day 13 & 14 — Iron Condor Journal" [ref=e215] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wne0tc/day_13_14_iron_condor_journal/
+        - generic "Click to expand" [ref=e216] [cursor=pointer]: "Sorry for the late update guys, was travelling and barely got time to post yesterday. 😅 Quick update: I closed the previous 2-lot IC on Monday morning, then entered the next trade with just 1 lot. But I ended up closing that one too after VIX cooled off, booking around +0.85%. At this point, I think that's enough for me this month, so I probably won't take another trade unless I get a setup that I genuinely like. No point trading just for the sake of having something to post. Tomorrow I'll finally post the much-awaited broker-verified monthly P&L 📊 — that'll most probably wrap up this month's journal. I'll most likely start trading again next week. Until then, hope you guys have enjoyed following the journey so far. If you have any questions, doubts, or anything you want me to cover, drop them below. 👇"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e218]: 💬 0 seen
+        - generic [ref=e219]:
+          - link "Open ↗" [ref=e220] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wne0tc/day_13_14_iron_condor_journal/
+          - button "Queue" [ref=e221] [cursor=pointer]
+          - button "Acted" [ref=e222] [cursor=pointer]
+          - button "Ignore" [ref=e223] [cursor=pointer]
+      - listitem [ref=e224]:
+        - generic [ref=e225]:
+          - generic [ref=e226]: r/BhartiyaStockMarket
+          - generic "9/22/2026, 3:36:37 PM" [ref=e227]: 2d ago
+          - generic [ref=e228]: u/Time-Alternative-964
+        - link "Semiconductors seem to be the next big industry for India. Here are a list of chemical companies who are actually serious about this sector!(i.redd.it)" [ref=e229] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wn5c98/semiconductors_seem_to_be_the_next_big_industry/
+        - generic "Click to expand" [ref=e230] [cursor=pointer]: https://x.com/Tijori1/status/2102286135456370837
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e232]: 💬 0 seen
+        - generic [ref=e233]:
+          - link "Open ↗" [ref=e234] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wn5c98/semiconductors_seem_to_be_the_next_big_industry/
+          - button "Queue" [ref=e235] [cursor=pointer]
+          - button "Acted" [ref=e236] [cursor=pointer]
+          - button "Ignore" [ref=e237] [cursor=pointer]
+      - listitem [ref=e238]:
+        - generic [ref=e239]:
+          - generic [ref=e240]: r/DalalStreetTalks
+          - generic "9/22/2026, 1:32:54 PM" [ref=e241]: 3d ago
+          - generic [ref=e242]: u/Gr8godz
+        - link "Dedollarization Happening ?" [ref=e243] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wn3aat/dedollarization_happening/
+        - generic "Click to expand" [ref=e244] [cursor=pointer]: US has threatened all the countries which allow Iranian Airlines to land in their countries to face being evicted out of the dollar system. This is a direct threat to the export economies of countries allowing Iran to land or fuel their aircrafts in their countries. US rubbing so many feathers and constantly threatening countries emanating from US's personal animosities with nations like Iran/Russia is going to get the countries across the globe to come into a huddle to find an answer to incessant histrionics and threats from the US. Dedollarization could be on the anvil and the direct consequence will be another parabolic rise in Gold prices as central banks around the world will try to hoard the precious metal as a weapon to be used in case of blockage of dollar access by the US. Please feel free to put forth your views and opinions.
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e246]: 💬 0 seen
+        - generic [ref=e247]:
+          - link "Open ↗" [ref=e248] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wn3aat/dedollarization_happening/
+          - button "Queue" [ref=e249] [cursor=pointer]
+          - button "Acted" [ref=e250] [cursor=pointer]
+          - button "Ignore" [ref=e251] [cursor=pointer]
+      - listitem [ref=e252]:
+        - generic [ref=e253]:
+          - generic [ref=e254]: r/DalalStreetTalks
+          - generic "9/22/2026, 8:23:34 AM" [ref=e255]: 3d ago
+          - generic [ref=e256]: u/Hot_Patience_3217
+        - link "What's with LICI?" [ref=e257] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wmxlpd/whats_with_lici/
+        - generic "Click to expand" [ref=e258] [cursor=pointer]: Any idea on why LICI is not getting stable even after the split. It should bounce back. But what is happening?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e260]: 💬 0 seen
+        - generic [ref=e261]:
+          - link "Open ↗" [ref=e262] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wmxlpd/whats_with_lici/
+          - button "Queue" [ref=e263] [cursor=pointer]
+          - button "Acted" [ref=e264] [cursor=pointer]
+          - button "Ignore" [ref=e265] [cursor=pointer]
+      - listitem [ref=e266]:
+        - generic [ref=e267]:
+          - generic [ref=e268]: r/BhartiyaStockMarket
+          - generic "9/22/2026, 7:23:49 AM" [ref=e269]: 3d ago
+          - generic [ref=e270]: u/SaltyIntroduction937
+        - 'link "Lenskart: ADIA is selling into strength — but it isn''t exiting" [ref=e271] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wmwbi1/lenskart_adia_is_selling_into_strength_but_it/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e273]: 💬 0 seen
+        - generic [ref=e274]:
+          - link "Open ↗" [ref=e275] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wmwbi1/lenskart_adia_is_selling_into_strength_but_it/
+          - button "Queue" [ref=e276] [cursor=pointer]
+          - button "Acted" [ref=e277] [cursor=pointer]
+          - button "Ignore" [ref=e278] [cursor=pointer]
+      - listitem [ref=e279]:
+        - generic [ref=e280]:
+          - generic [ref=e281]: r/BhartiyaStockMarket
+          - generic "9/21/2026, 6:23:45 PM" [ref=e282]: 3d ago
+          - generic [ref=e283]: u/fall_mojo
+        - link "How High-Speed Traders Made Billions in India(youtu.be)" [ref=e284] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wmbyqm/how_highspeed_traders_made_billions_in_india/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e286]: 💬 0 seen
+        - generic [ref=e287]:
+          - link "Open ↗" [ref=e288] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wmbyqm/how_highspeed_traders_made_billions_in_india/
+          - button "Queue" [ref=e289] [cursor=pointer]
+          - button "Acted" [ref=e290] [cursor=pointer]
+          - button "Ignore" [ref=e291] [cursor=pointer]
+      - listitem [ref=e292]:
+        - generic [ref=e293]:
+          - generic [ref=e294]: r/DalalStreetTalks
+          - generic "9/21/2026, 4:52:12 PM" [ref=e295]: 3d ago
+          - generic [ref=e296]: u/the_algo_trader_
+        - link "The Silent Winner in Private Banking Showdown" [ref=e297] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wm9znq/the_silent_winner_in_private_banking_showdown/
+        - generic "Click to expand" [ref=e298] [cursor=pointer]: "Hey folks, Rahul here. You know how it's - in every sector, there are these two giants everyone loves to compare and debate about. We spend hours dissecting their quarterly results, their lending books, their branch expansions. But sometimes, while we're all fixated on the main event, a dark horse quietly runs past everyone. The Illusion of Choice: When it comes to private sector banks in India, the most common debate often boils down to two heavyweights: HDFC Bank and ICICI Bank. Everyone has their favourite, their reasons for backing one over the other for consistency, growth, or asset quality. It feels like the entire banking investment universe revolves around these two titans. The Plot Twist: But what if I told you that over a significant historical period, another private bank, often seen as more conservative or simply not as \"flashy\" in daily discussions, quietly delivered superior returns? I'm talking about Kotak Mahindra Bank. For a historical five-year stretch, from January 2010 to December 2014, while everyone was busy weighing HDFC Bank's stability against ICICI Bank's aggressive growth, Kotak silently outpaced both. The Hard Numbers (Illustrative Historical Returns: Jan 2010 - Dec 2014) Bank Approximate Returns (%) HDFC Bank ~150% ICICI Bank ~120% Kotak Mahindra Bank ~250% Disclaimer: These are illustrative historical returns for the specified period and are not current data. The Underlying Driver: • Conservative Growth with Focus: Kotak’s relatively conservative approach to lending, especially in stressed asset cycles, helped it maintain asset quality and focus on profitable segments like wealth management and higher-yielding corporate loans. • Smaller Base Effect: Starting from a relatively smaller base compared to the established giants at the time, even consistent, quality growth translated into significantly higher percentage returns for Kotak. • Strategic Expansion: While not as aggressive in branch expansion as some peers, Kotak made targeted moves, consolidating its presence in lucrative markets and customer segments, which paid off in shareholder value. The Verdict: This isn't to say one bank is inherently better than the other, but it does highlight how tunnel vision on the perceived \"leaders\" can sometimes make us miss opportunities right under our noses. Do you think this kind of quieter, focused outperformance is a sustainable structural advantage for certain players in the banking sector, or was this specific period just a temporary anomaly driven by unique market conditions? What are your thoughts?"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e300]: 💬 0 seen
+        - generic [ref=e301]:
+          - link "Open ↗" [ref=e302] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wm9znq/the_silent_winner_in_private_banking_showdown/
+          - button "Queue" [ref=e303] [cursor=pointer]
+          - button "Acted" [ref=e304] [cursor=pointer]
+          - button "Ignore" [ref=e305] [cursor=pointer]
+      - listitem [ref=e306]:
+        - generic [ref=e307]:
+          - generic [ref=e308]: r/DalalStreetTalks
+          - generic "9/21/2026, 4:48:32 PM" [ref=e309]: 3d ago
+          - generic [ref=e310]: u/the_algo_trader_
+        - link "Gopal Snacks took a hit today - worth thinking about what a rating outlook means" [ref=e311] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wm9x8j/gopal_snacks_took_a_hit_today_worth_thinking/
+        - generic "Click to expand" [ref=e312] [cursor=pointer]: Crisil revising Gopal Snacks' outlook to 'negative' seemed to spook the market, even though their actual ratings stayed the same. It just goes to show how much weight investors put on these forward-looking signals from rating agencies. It's not a full downgrade, but the market clearly didn't wait around for one, suggesting some underlying nervousness. Anyone else watching this trend for other companies, seeing similar reactions to outlook changes?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e314]: 💬 0 seen
+        - generic [ref=e315]:
+          - link "Open ↗" [ref=e316] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wm9x8j/gopal_snacks_took_a_hit_today_worth_thinking/
+          - button "Queue" [ref=e317] [cursor=pointer]
+          - button "Acted" [ref=e318] [cursor=pointer]
+          - button "Ignore" [ref=e319] [cursor=pointer]
+      - listitem [ref=e320]:
+        - generic [ref=e321]:
+          - generic [ref=e322]: r/BhartiyaStockMarket
+          - generic "9/21/2026, 2:26:51 PM" [ref=e323]: 3d ago
+          - generic [ref=e324]: u/Time-Alternative-964
+        - link "Why ACE did a JV with KATO?-ACE and Japan's Kato Works signed the definitive investment and shareholders agreement on 11 March 2026 and incorporated ACE KATO Private Limited, a 50:50 entity with total capital of 200crores with Kato putting in ₹100crores. -With the base in Haryana and production!(i.redd.it)" [ref=e325] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wm7dc5/why_ace_did_a_jv_with_katoace_and_japans_kato/
+        - generic "Click to expand" [ref=e326] [cursor=pointer]: "Why ACE did a JV with KATO? -ACE and Japan's Kato Works signed the definitive investment and shareholders agreement on 11 March 2026 and incorporated ACE KATO Private Limited, a 50:50 entity with total capital of 200crores with Kato putting in ₹100crores. -With the base in Haryana and production of truck cranes, crawler cranes and rough terrain cranes for India and export markets. The plant is an 11-acre facility with roughly ₹200 crore of initial investment. -ACE moved its existing Heavy Cranes Business i.e. ₹85.77 crore of FY25 standalone revenue, 2.58% of the total into the JV on a slump sale basis, with ACE subscribing to JV shares as consideration, taking its holding from 99% down to the 50:50 split, targeted for completion by 30 June 2026. Why it's interesting: -ACE's core is pick-and-carry, where it's the global volume leader but the segment is mature, cyclical and low-ticket. Truck, crawler and rough terrain cranes are the high-capacity end and the segment Indian OEMs have never cracked, where demand has been met largely by imported new and used machines from Chinese, Japanese and European names. -The barrier there is engineering, not assembly: boom design, hydraulics, load-moment control, heavy structural fabrication. A JV buys that capability instead of spending a decade developing it. The structure is also capital-efficient. -ACE is risking roughly ₹100 crore of its own money and contributing a business that was 2.6% of revenue, for a call option on a segment with ticket sizes many multiples of pick-and-carry, and with end markets of refineries, metros, wind, ports, data centres, defence that are structurally growing. -Kato's side of the logic is explicit: expanding overseas sales is a core plank of its three-year mid-term plan, and India gives it a cost base to export from. https://x.com/soicfinance/status/2101542124789653899?s=20"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e328]: 💬 0 seen
+        - generic [ref=e329]:
+          - link "Open ↗" [ref=e330] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wm7dc5/why_ace_did_a_jv_with_katoace_and_japans_kato/
+          - button "Queue" [ref=e331] [cursor=pointer]
+          - button "Acted" [ref=e332] [cursor=pointer]
+          - button "Ignore" [ref=e333] [cursor=pointer]
+      - listitem [ref=e334]:
+        - generic [ref=e335]:
+          - generic [ref=e336]: r/BhartiyaStockMarket
+          - generic "9/21/2026, 1:27:36 PM" [ref=e337]: 4d ago
+          - generic [ref=e338]: u/viewmind
+        - link "🇮🇳 We built India's first equity research MCP for Claude — forensic scores, IPO analysis, MF flows, and screening across 5,600+ NSE/BSE stocks" [ref=e339] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wm6dsd/we_built_indias_first_equity_research_mcp_for/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e341]: 💬 0 seen
+        - generic [ref=e342]:
+          - link "Open ↗" [ref=e343] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wm6dsd/we_built_indias_first_equity_research_mcp_for/
+          - button "Queue" [ref=e344] [cursor=pointer]
+          - button "Acted" [ref=e345] [cursor=pointer]
+          - button "Ignore" [ref=e346] [cursor=pointer]
+      - listitem [ref=e347]:
+        - generic [ref=e348]:
+          - generic [ref=e349]: r/DalalStreetTalks
+          - generic "9/19/2026, 8:02:00 PM" [ref=e350]: 5d ago
+          - generic [ref=e351]: u/Terrible-Title-3603
+        - link "Journey so far" [ref=e352] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wkns0t/journey_so_far/
+        - generic "Click to expand" [ref=e353] [cursor=pointer]: When I entered, VIX was around 10.5, and at one point it went to around 13.4 — almost a 30% jump. NIFTY also had some pretty good volatility, but mostly stayed within my expected range. What surprised me most was how important market behaviour and experience were. I made adjustments along the way, but I also cut the profit much earlier than I could have, because I didn't want to squeeze every last rupee out of the trade. And honestly, this trade made me realise that understanding the overall market behaviour is far more important than simply getting the entry right. You can have the perfect entry, but if you don't understand what's happening after you enter, it doesn't mean much. That's probably where experience matters the most — knowing when to adjust, when to hold, and when to just get out. Rising VIX was definitely a headwind for my short-vega position, but despite a ~30% rise in VIX, the position remained manageable. Still learning, but this has probably been one of my biggest takeaways from the journal so far. Also stay tuned for monthly pnl I'll definitely share everything transparently next weekend
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e355]: 💬 0 seen
+        - generic [ref=e356]:
+          - link "Open ↗" [ref=e357] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wkns0t/journey_so_far/
+          - button "Queue" [ref=e358] [cursor=pointer]
+          - button "Acted" [ref=e359] [cursor=pointer]
+          - button "Ignore" [ref=e360] [cursor=pointer]
+      - listitem [ref=e361]:
+        - generic [ref=e362]:
+          - generic [ref=e363]: r/DalalStreetTalks
+          - generic "9/19/2026, 7:57:59 PM" [ref=e364]: 5d ago
+          - generic [ref=e365]: u/Nameistkn0007
+        - link "Dipity dipty dip(v.redd.it)" [ref=e366] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wknolm/dipity_dipty_dip/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e368]: 💬 0 seen
+        - generic [ref=e369]:
+          - link "Open ↗" [ref=e370] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wknolm/dipity_dipty_dip/
+          - button "Queue" [ref=e371] [cursor=pointer]
+          - button "Acted" [ref=e372] [cursor=pointer]
+          - button "Ignore" [ref=e373] [cursor=pointer]
+      - listitem [ref=e374]:
+        - generic [ref=e375]:
+          - generic [ref=e376]: r/BhartiyaStockMarket
+          - generic "9/19/2026, 4:35:29 PM" [ref=e377]: 5d ago
+          - generic [ref=e378]: u/SaltyIntroduction937
+        - 'link "Veegaland: Astorne buys 2.8% on Day 1, while the promoter buys another 1.6%" [ref=e379] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wkjbrl/veegaland_astorne_buys_28_on_day_1_while_the/
+        - generic "Click to expand" [ref=e380] [cursor=pointer]: "This is one of the more interesting listing-day trades I've come across recently. Astorne Capital VCC–Arven bought 13.85 lakh shares of Veegaland Developers at ₹154, worth about ₹21.3 crore, on the first day of trading. At the same time, founder and promoter Chittilappilly Thomas Kochouseph bought another 8 lakh shares at ₹146.37, worth about ₹11.7 crore. The other visible trades included Neo Apex buying 3 lakh shares, while Kuber India Opportunity Fund and LRSD Securities sold 2.93 lakh and 3.85 lakh respectively. Investor Action Shares Price Approx. value Astorne Capital VCC–Arven Buy 13.85 lakh ₹154.00 ₹21.3 cr Chittilappilly Thomas Kochouseph Buy 8.00 lakh ₹146.37 ₹11.7 cr Neo Apex Share Broking Buy 3.00 lakh ₹146.30 ₹4.4 cr Kuber India Opportunity Fund Sell 2.93 lakh ₹154.00 ₹4.5 cr LRSD Securities Sell 3.85 lakh ₹148.63 ₹5.7 cr What makes Astorne's purchase particularly interesting is where it bought. Veegaland's IPO price was ₹140, while the stock opened at ₹154, a 10% premium. Astorne bought its entire 13.85 lakh position at ₹154 — effectively at the listing price and the day's high — before the stock slipped and closed around ₹146.30. So this wasn't a case of an investor waiting for a weak debut and buying cheaply. It was a deliberate ₹21.3 crore post-listing entry at a valuation already above the IPO price. The promoter purchase is a different signal, and arguably just as interesting. Chittilappilly Thomas Kochouseph already held 46.56% of Veegaland, with total promoter ownership at 63.69% around the listing, and then bought another 1.64% for ₹11.7 crore. That means the founder was increasing his direct economic exposure immediately after the company came to market. For me, the real story isn't the 4.5% listing gain. It is the shareholder behaviour: a foreign investment vehicle taking ~2.8% at the listing price, while the promoter simultaneously adds ~1.6% to his own holding. The next few transactions will tell us whether this was simply Day-1 positioning or the beginning of something more substantial."
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e382]: 💬 0 seen
+        - generic [ref=e383]:
+          - link "Open ↗" [ref=e384] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wkjbrl/veegaland_astorne_buys_28_on_day_1_while_the/
+          - button "Queue" [ref=e385] [cursor=pointer]
+          - button "Acted" [ref=e386] [cursor=pointer]
+          - button "Ignore" [ref=e387] [cursor=pointer]
+      - listitem [ref=e388]:
+        - generic [ref=e389]:
+          - generic [ref=e390]: r/BhartiyaStockMarket
+          - generic "9/19/2026, 4:25:08 PM" [ref=e391]: 5d ago
+          - generic [ref=e392]: u/SaltyIntroduction937
+        - 'link "Entero Healthcare: HDFC MF just picked up 3.2% — and a family trust is steadily moving out" [ref=e393] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wkj4s1/entero_healthcare_hdfc_mf_just_picked_up_32_and_a/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e395]: 💬 0 seen
+        - generic [ref=e396]:
+          - link "Open ↗" [ref=e397] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wkj4s1/entero_healthcare_hdfc_mf_just_picked_up_32_and_a/
+          - button "Queue" [ref=e398] [cursor=pointer]
+          - button "Acted" [ref=e399] [cursor=pointer]
+          - button "Ignore" [ref=e400] [cursor=pointer]
+      - listitem [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]: r/DalalStreetTalks
+          - generic "9/19/2026, 9:49:17 AM" [ref=e404]: 6d ago
+          - generic [ref=e405]: u/FiftyShadesOfJayy_
+        - link "I’m reading the market mega trends…are you?" [ref=e406] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wkc366/im_reading_the_market_mega_trendsare_you/
+        - generic "Click to expand" [ref=e407] [cursor=pointer]: Remember the old times when holding anything outside the Nifty50 would felt like a guaranteed portfolio self-sabotage? Well, not anymore…the stats are getting weird and interestingly so! 10-13 years ago, top 50 heavyweights basically owned the room with more than 60% of the entire Indian equity market cap. Cut to today, and their share has shrunk to about 40%. That’s almost a third of their empire gone! Meanwhile, tiny microcaps (the Nifty Microcap 250) alone has quietly more than doubled their piece of the pie from 1.5% to almost 4%. We all know, the Parag Parikh Flexicaps of the world now cannot afford to put all their money in the HDFCs of the world…It’s like all the fresh liquidity is not having no option but to explore some high quality small and micro caps, sooner or later! Now, don't get me wrong! I'm definitely not advocating going full hero mode and dumping your life savings into a random microcap company that operates out of a garage. But staying purely in sleepy old mega-caps feels a bit like holding onto a flip phone in 2026. We all know what happened to the Asian Paints monopoly and now what HDFC bank is going through even after great results at this scale. With all the new IPOs dropping and risk appetite spreading, the sweet spot seems to be having a chaotic little mix of both so you don't miss the party. Open to hear your thoughts on this…Are you guys rebalancing into smaller caps or are you still hugging your giant mega-caps for safety?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e409]: 💬 0 seen
+        - generic [ref=e410]:
+          - link "Open ↗" [ref=e411] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wkc366/im_reading_the_market_mega_trendsare_you/
+          - button "Queue" [ref=e412] [cursor=pointer]
+          - button "Acted" [ref=e413] [cursor=pointer]
+          - button "Ignore" [ref=e414] [cursor=pointer]
+      - listitem [ref=e415]:
+        - generic [ref=e416]:
+          - generic [ref=e417]: r/DalalStreetTalks
+          - generic "9/18/2026, 9:30:36 PM" [ref=e418]: 6d ago
+          - generic [ref=e419]: u/Gr8godz
+        - link "Stocks of different time frames .." [ref=e420] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wju7ko/stocks_of_different_time_frames/
+        - generic "Click to expand" [ref=e421] [cursor=pointer]: Some stocks are for ultra short term trading. Some are for 2-3 years , some are for 5-10 years and some are for life... Do you have stocks held on for these time frames ? Has the strategies worked ? You may name the stocks of your choice without giving and buy or sell recommendations.. I will list mine ... 1) Sudeep Pharma (Ultra short term 1-4 months) 2) wockhardt ( 2 years) 3) Hariom Pipes (5 years) 4) Eternal (till eternity)... 😎 Please note that none of the stocks named above are buy recommendations or investment ideas.. stocks have been named for discussion purposes only.
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e423]: 💬 0 seen
+        - generic [ref=e424]:
+          - link "Open ↗" [ref=e425] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wju7ko/stocks_of_different_time_frames/
+          - button "Queue" [ref=e426] [cursor=pointer]
+          - button "Acted" [ref=e427] [cursor=pointer]
+          - button "Ignore" [ref=e428] [cursor=pointer]
+      - listitem [ref=e429]:
+        - generic [ref=e430]:
+          - generic [ref=e431]: r/DalalStreetTalks
+          - generic "9/18/2026, 8:55:16 PM" [ref=e432]: 6d ago
+          - generic [ref=e433]: u/Terrible-Title-3603
+        - link "Day 12 — Iron Condor Journal 🦅" [ref=e434] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wjt8xl/day_12_iron_condor_journal/
+        - generic "Click to expand" [ref=e435] [cursor=pointer]: "Another completely normal day. And honestly… boring is exactly what I want. No major adjustment today, just one adjustment on the PE side to make the condor slightly asymmetric. Current position: 💰 MTM: +₹2,945 🎯 Max Profit: ₹7,875 📉 Max Loss: -₹31,125 📍 Expiry Breakevens: 22,839 – 23,861 ⚖️ Delta: 0 ⏳ Theta: +481 🔥 Decay: +1,434 📉 Vega: -1,148 India VIX dropped another 7.36% today, closing at 11.39. I made the PE-side adjustment because, based on the current setup and the event risk I'm watching, I feel the downside risk is relatively lower than the upside risk, so I’m comfortable making the condor slightly asymmetric. The interesting part is that even after the adjustment, the overall position is sitting at Delta 0, which is pretty much where I want it right now. Currently sitting at almost ₹3k profit, so let's see what the weekend brings. Tomorrow I’ll probably make a few posts about some other things I have in mind rather than just another P&L update. How are you guys finding this journey so far? What would you actually like me to cover next? Let's see where this journal goes. 👀"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e437]: 💬 0 seen
+        - generic [ref=e438]:
+          - link "Open ↗" [ref=e439] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wjt8xl/day_12_iron_condor_journal/
+          - button "Queue" [ref=e440] [cursor=pointer]
+          - button "Acted" [ref=e441] [cursor=pointer]
+          - button "Ignore" [ref=e442] [cursor=pointer]
+      - listitem [ref=e443]:
+        - generic [ref=e444]:
+          - generic [ref=e445]: r/DalalStreetTalks
+          - generic "9/18/2026, 4:30:00 PM" [ref=e446]: 6d ago
+          - generic [ref=e447]: u/the_algo_trader_
+        - link "Big questions for Nestle after FSSAI's legal move" [ref=e448] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wjn24a/big_questions_for_nestle_after_fssais_legal_move/
+        - generic "Click to expand" [ref=e449] [cursor=pointer]: That FSSAI action against Nestle India today for their infant nutrition products caught my eye. This isn't just about some minor ad claim; legal action from the food regulator over things like '5HMOs' and 'Whey Protein' for baby food is pretty serious. For a company that builds so much on trust and brand reputation, especially in such a sensitive category, this could have a significant ripple effect on consumer confidence. If you're holding FMCG stocks, particularly Nestle, it's worth thinking about the potential long-term brand implications here. What do you all make of this development?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e451]: 💬 0 seen
+        - generic [ref=e452]:
+          - link "Open ↗" [ref=e453] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wjn24a/big_questions_for_nestle_after_fssais_legal_move/
+          - button "Queue" [ref=e454] [cursor=pointer]
+          - button "Acted" [ref=e455] [cursor=pointer]
+          - button "Ignore" [ref=e456] [cursor=pointer]
+      - listitem [ref=e457]:
+        - generic [ref=e458]:
+          - generic [ref=e459]: r/BhartiyaStockMarket
+          - generic "9/18/2026, 7:19:57 AM" [ref=e460]: 7d ago
+          - generic [ref=e461]: u/SaltyIntroduction937
+        - 'link "Karamtara: Authum bought ₹176 crore after the stock had already jumped 38%" [ref=e462] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wjcxsv/karamtara_authum_bought_176_crore_after_the_stock/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e464]: 💬 0 seen
+        - generic [ref=e465]:
+          - link "Open ↗" [ref=e466] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wjcxsv/karamtara_authum_bought_176_crore_after_the_stock/
+          - button "Queue" [ref=e467] [cursor=pointer]
+          - button "Acted" [ref=e468] [cursor=pointer]
+          - button "Ignore" [ref=e469] [cursor=pointer]
+      - listitem [ref=e470]:
+        - generic [ref=e471]:
+          - generic [ref=e472]: r/BhartiyaStockMarket
+          - generic "9/17/2026, 9:33:29 PM" [ref=e473]: 7d ago
+          - generic [ref=e474]: u/metricshour
+        - link "BHP Up +3.0% as Iron Ore Buyers Return 58.2% Revenue Tied Directly to China(metricshour.com)" [ref=e475] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wiy3s7/bhp_up_30_as_iron_ore_buyers_return_582_revenue/
+        - generic "Click to expand" [ref=e476] [cursor=pointer]: BHP Group up +3.0% today as buyers return to iron ore miners and dividend names. China accounts for 58.2% of FY2026 revenue, Japan holds 9.9%, and India sits at 6.2%. Australian operational base holding at 2.0% GDP and a 4.35% policy rate. Bank of Japan rate decision on Sep 18 directly impacts the 9.9% Japan revenue slice. Live stock dashboard
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e478]: 💬 0 seen
+        - generic [ref=e479]:
+          - link "Open ↗" [ref=e480] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wiy3s7/bhp_up_30_as_iron_ore_buyers_return_582_revenue/
+          - button "Queue" [ref=e481] [cursor=pointer]
+          - button "Acted" [ref=e482] [cursor=pointer]
+          - button "Ignore" [ref=e483] [cursor=pointer]
+      - listitem [ref=e484]:
+        - generic [ref=e485]:
+          - generic [ref=e486]: r/DalalStreetTalks
+          - generic "9/17/2026, 8:53:57 PM" [ref=e487]: 7d ago
+          - generic [ref=e488]: u/Terrible-Title-3603
+        - link "Day 11 — Iron Condor Journal" [ref=e489] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wix166/day_11_iron_condor_journal/
+        - generic "Click to expand" [ref=e490] [cursor=pointer]: "Another boring day. And honestly, that’s exactly what I want. 😂 No adjustment required today. This time I’m trading only 2 lots, keeping the position smaller and easier to manage. 📊 Current MTM: +₹1,219 🎯 Max Profit: ~₹7,225 📈 Delta: -1 ⏳ Theta: +474 💰 Decay: +361 📉 Vega: -1,116 My plan is simple: book around 40–50% of the max profit rather than trying to squeeze every last rupee out of the trade. The current position is sitting comfortably within the defined range, so for now there’s nothing to adjust. An Iron Condor is basically about letting the structure do its job when price stays within the range Now the bigger question 👇 From next month, should I continue this Iron Condor journal and go deeper into adjustments, Greeks, entries/exits, IV, etc.? Or should I start a completely different options strategy from Day 1 and document that journey too? I’m leaning towards making this more than just a P&L journal — actually showing how the strategy is managed trade by trade. What would you guys prefer?"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e492]: 💬 0 seen
+        - generic [ref=e493]:
+          - link "Open ↗" [ref=e494] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wix166/day_11_iron_condor_journal/
+          - button "Queue" [ref=e495] [cursor=pointer]
+          - button "Acted" [ref=e496] [cursor=pointer]
+          - button "Ignore" [ref=e497] [cursor=pointer]
+      - listitem [ref=e498]:
+        - generic [ref=e499]:
+          - generic [ref=e500]: r/DalalStreetTalks
+          - generic "9/17/2026, 12:49:25 PM" [ref=e501]: 8d ago
+          - generic [ref=e502]: u/Euphoric_Wash_8823
+        - link "best app for mutual fund sip investing?" [ref=e503] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wimzu1/best_app_for_mutual_fund_sip_investing/
+        - generic "Click to expand" [ref=e504] [cursor=pointer]: I've recently started earning now and looking to set aside some amount every month and invest thru sip, ive selected the split as 40-40-20 for Index,mid cap, and small cap. But rn im confused on which app to use for this as there are so many. I just need a good app for sip with less charges and 0 amc.
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e506]: 💬 0 seen
+        - generic [ref=e507]:
+          - link "Open ↗" [ref=e508] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wimzu1/best_app_for_mutual_fund_sip_investing/
+          - button "Queue" [ref=e509] [cursor=pointer]
+          - button "Acted" [ref=e510] [cursor=pointer]
+          - button "Ignore" [ref=e511] [cursor=pointer]
+      - listitem [ref=e512]:
+        - generic [ref=e513]:
+          - generic [ref=e514]: r/BhartiyaStockMarket
+          - generic "9/17/2026, 10:23:14 AM" [ref=e515]: 8d ago
+          - generic [ref=e516]: u/SaltyIntroduction937
+        - 'link "Glass Wall Systems: the listing-day buying is more interesting than the 18% debut" [ref=e517] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wikcec/glass_wall_systems_the_listingday_buying_is_more/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e519]: 💬 0 seen
+        - generic [ref=e520]:
+          - link "Open ↗" [ref=e521] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wikcec/glass_wall_systems_the_listingday_buying_is_more/
+          - button "Queue" [ref=e522] [cursor=pointer]
+          - button "Acted" [ref=e523] [cursor=pointer]
+          - button "Ignore" [ref=e524] [cursor=pointer]
+      - listitem [ref=e525]:
+        - generic [ref=e526]:
+          - generic [ref=e527]: r/DalalStreetTalks
+          - generic "9/16/2026, 11:47:49 PM" [ref=e528]: 8d ago
+          - generic [ref=e529]: u/Gr8godz
+        - link "Are Indian equity investors prepared for a change in the interest-rate cycle?" [ref=e530] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wi576e/are_indian_equity_investors_prepared_for_a_change/
+        - generic "Click to expand" [ref=e531] [cursor=pointer]: "The global equity markets have had the tailwind of a broad rate-cut cycle over the last two years. Historically, falling interest rates tend to support equity valuations, liquidity and risk appetite. But what happens when the cycle reverses? If the Fed has now started hiking rates by 25 bps, it could be an early indication that the global interest-rate environment is beginning to change. And the timing is particularly interesting for India. Despite the global rally of the last two years, Indian equities have been down around 12% over the same period, significantly underperforming several major global markets. If the world is moving from: Rate cuts → pause → rate hikes then Indian investors may have to navigate an environment very different from the one they have become accustomed to. The question is therefore not simply: “Will the market go up or down?” The more important question is: “Are investors positioned appropriately for the next phase of the monetary cycle?” This is precisely where professional advice becomes valuable. A good financial adviser is not merely someone who identifies stocks during bull markets. The real test of an adviser is whether they can help investors navigate uncertainty, control risk, maintain discipline and protect long-term wealth when market conditions become difficult. The best financial advisers don't disappear when markets turn bearish. They become even more valuable. For investors, having a competent, SEBI-registered Investment Adviser can make the difference between reacting emotionally to a difficult market and navigating it with a well-defined investment strategy. The next phase of the market may demand a very different approach from the last two years. Are we prepared for it? #IndianStockMarket #Nifty50 #BankNifty #InterestRates #MonetaryPolicy #Investing #WealthCreation #InvestmentAdvisory #SEBIRIA #RiskManagement #FinancialPlanning #EquityMarkets"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e533]: 💬 0 seen
+        - generic [ref=e534]:
+          - link "Open ↗" [ref=e535] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wi576e/are_indian_equity_investors_prepared_for_a_change/
+          - button "Queue" [ref=e536] [cursor=pointer]
+          - button "Acted" [ref=e537] [cursor=pointer]
+          - button "Ignore" [ref=e538] [cursor=pointer]
+      - listitem [ref=e539]:
+        - generic [ref=e540]:
+          - generic [ref=e541]: r/BhartiyaStockMarket
+          - generic "9/16/2026, 10:29:38 PM" [ref=e542]: 8d ago
+          - generic [ref=e543]: u/Time-Alternative-964
+        - link "Himadri eyes 70% exports with full capacity utilisation at Birla Tyres | Company News - Business Standard(business-standard.com)" [ref=e544] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wi2znb/himadri_eyes_70_exports_with_full_capacity/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e546]: 💬 0 seen
+        - generic [ref=e547]:
+          - link "Open ↗" [ref=e548] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wi2znb/himadri_eyes_70_exports_with_full_capacity/
+          - button "Queue" [ref=e549] [cursor=pointer]
+          - button "Acted" [ref=e550] [cursor=pointer]
+          - button "Ignore" [ref=e551] [cursor=pointer]
+      - listitem [ref=e552]:
+        - generic [ref=e553]:
+          - generic [ref=e554]: r/DalalStreetTalks
+          - generic "9/16/2026, 10:08:14 PM" [ref=e555]: 8d ago
+          - generic [ref=e556]: u/Terrible-Title-3603
+        - link "Day 10 — Iron Condor Journal 🦅" [ref=e557] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wi2dzd/day_10_iron_condor_journal/
+        - generic "Click to expand" [ref=e558] [cursor=pointer]: "Today was honestly boring. And that's exactly what I want. I entered with a third lot today, but then realised the Fed interest-rate meeting is delayed, so I decided not to carry that additional exposure and closed that lot again. I'll reassess tomorrow. Apart from that, no major adjustment today. The only structural change I made was bringing one of the CE hedge legs closer, which made the condor more symmetrical. The position is now sitting at around delta-neutral. Current snapshot: NIFTY: 23,217.6 Total P&L: -₹686 Booked P&L: +₹1,342 Unbooked P&L: -₹2,028 Delta: +1.3 Vega: -1,020 Total decay: ~₹320 Expiry breakevens: 22,794 – 23,856 Now we wait. And honestly, this is something I've started appreciating more and more with option selling: The more boring the trade feels, the better. 😂 There's no adrenaline. No staring at candles every 30 seconds. No “NIFTY is going up, BUY CE!!” No dopamine hit from watching an option double in 10 minutes. It's just: Build → manage → wait → let time do its thing. Option buying definitely has more kick. 😂 But that's not the objective here. The objective is to build a process that doesn't require me to be right about every single market move. And here's the nasty part: If you need excitement from your trades, this strategy will probably bore the shit out of you. That's actually the point. I'm not looking for a trade that makes me feel like a genius. I want a trade that makes me feel absolutely nothing. Let's see what tomorrow brings. 👀 Not financial advice — documenting my own trade and thought process."
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e560]: 💬 0 seen
+        - generic [ref=e561]:
+          - link "Open ↗" [ref=e562] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wi2dzd/day_10_iron_condor_journal/
+          - button "Queue" [ref=e563] [cursor=pointer]
+          - button "Acted" [ref=e564] [cursor=pointer]
+          - button "Ignore" [ref=e565] [cursor=pointer]
+      - listitem [ref=e566]:
+        - generic [ref=e567]:
+          - generic [ref=e568]: r/BhartiyaStockMarket
+          - generic "9/16/2026, 8:06:41 PM" [ref=e569]: 8d ago
+          - generic [ref=e570]: u/Time-Alternative-964
+        - 'link "Growth Projections for leading NBFC''s src : ICICI Sec(i.redd.it)" [ref=e571] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1whz1db/growth_projections_for_leading_nbfcs_src_icici_sec/
+        - generic "Click to expand" [ref=e572] [cursor=pointer]: https://x.com/EquityInsightss/status/2100143765789036866
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e574]: 💬 0 seen
+        - generic [ref=e575]:
+          - link "Open ↗" [ref=e576] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1whz1db/growth_projections_for_leading_nbfcs_src_icici_sec/
+          - button "Queue" [ref=e577] [cursor=pointer]
+          - button "Acted" [ref=e578] [cursor=pointer]
+          - button "Ignore" [ref=e579] [cursor=pointer]
+      - listitem [ref=e580]:
+        - generic [ref=e581]:
+          - generic [ref=e582]: r/DalalStreetTalks
+          - generic "9/15/2026, 8:43:48 PM" [ref=e583]: 9d ago
+          - generic [ref=e584]: u/the_algo_trader_
+        - link "Banks rallied hard today - but is anyone else suspicious about the timing?" [ref=e585] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wh35k2/banks_rallied_hard_today_but_is_anyone_else/
+        - generic "Click to expand" [ref=e586] [cursor=pointer]: It feels like the sector just decided to shake off all the concerns about asset quality and rising interest rates overnight. Maybe there's a large institutional buyer quietly accumulating positions, or perhaps it's just market makers positioning for something coming out next week. It's a bit too neat for my liking. Anyone else watching this?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e588]: 💬 0 seen
+        - generic [ref=e589]:
+          - link "Open ↗" [ref=e590] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wh35k2/banks_rallied_hard_today_but_is_anyone_else/
+          - button "Queue" [ref=e591] [cursor=pointer]
+          - button "Acted" [ref=e592] [cursor=pointer]
+          - button "Ignore" [ref=e593] [cursor=pointer]
+      - listitem [ref=e594]:
+        - generic [ref=e595]:
+          - generic [ref=e596]: r/DalalStreetTalks
+          - generic "9/15/2026, 8:37:37 PM" [ref=e597]: 9d ago
+          - generic [ref=e598]: u/Terrible-Title-3603
+        - link "Day 9 — Iron condor journal" [ref=e599] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wh2zon/day_9_iron_condor_journal/
+        - generic "Click to expand" [ref=e600] [cursor=pointer]: "As I told you guys, I exited the moment I got the opportunity. After all charges, the final P&L should be somewhere around +₹1,600–1,700. And honestly, I think exiting there was one of the best decisions I could've made. I know some of you might look at this and say: \"Bro, you just got lucky.\" But I don't think this was luck. I had predefined rules for when and how I wanted to manage the position, and I followed them. More importantly, I had the presence of mind to actually respect those rules when the opportunity came. And if you've been following the journal, you'll remember that in the previous trade I also booked relatively early at around +₹1.9k MTM. This time, I did the same thing. And just look at what happened afterwards. If I had stayed in the position hoping to squeeze out the last bit of premium, the P&L could've looked very different as NIFTY started moving aggressively. That's something I really want to discuss in more detail — when to stop defending a position and simply take what's available. I'll make a proper post about the thought process behind this on Saturday/Sunday because there's actually a lot to unpack from this first trade. New Position — September Monthly Expiry And now we're onto the next position. This one is for the September monthly expiry. Current structure: 2x 22600 PE bought 1x 22800 PE sold 1x 22900 PE sold 2x 23800 CE sold 2x 24100 CE bought Current NIFTY: ~23,119 Current MTM: ~ -₹1.55k Expiry breakevens: ~22,792 – 23,858 Max profit: ~₹7.5k Max loss: ~₹31.5k I'm also going to be completely honest here — I panic-adjusted this one. 😂 I was sleeping and woke up around the close, saw the move and aggressively adjusted the call side to 23,800 CE. Not my ideal way of managing a position, but it's part of the journal. I'm not going to hide the decisions that weren't perfect. Now let's see how this one develops. The main thing I'm watching is whether NIFTY reverses aggressively from here. If it doesn't, the current structure should have some room to breathe. And as always, I'll keep documenting the good, the bad and the stupid decisions along the way. One trade closed. One new trade begins. Let's see what September monthly expiry has in store. 🦅"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e602]: 💬 0 seen
+        - generic [ref=e603]:
+          - link "Open ↗" [ref=e604] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wh2zon/day_9_iron_condor_journal/
+          - button "Queue" [ref=e605] [cursor=pointer]
+          - button "Acted" [ref=e606] [cursor=pointer]
+          - button "Ignore" [ref=e607] [cursor=pointer]
+      - listitem [ref=e608]:
+        - generic [ref=e609]:
+          - generic [ref=e610]: r/BhartiyaStockMarket
+          - generic "9/15/2026, 3:05:06 PM" [ref=e611]: 9d ago
+          - generic [ref=e612]: u/Independent-Draft644
+        - 'link "Nifty EPS Growth Stays Strong💪 : The lovely propaganda machine LMAO(i.redd.it)" [ref=e613] [cursor=pointer]':
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgvl3t/nifty_eps_growth_stays_strong_the_lovely/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e615]: 💬 0 seen
+        - generic [ref=e616]:
+          - link "Open ↗" [ref=e617] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgvl3t/nifty_eps_growth_stays_strong_the_lovely/
+          - button "Queue" [ref=e618] [cursor=pointer]
+          - button "Acted" [ref=e619] [cursor=pointer]
+          - button "Ignore" [ref=e620] [cursor=pointer]
+      - listitem [ref=e621]:
+        - generic [ref=e622]:
+          - generic [ref=e623]: r/DalalStreetTalks
+          - generic "9/15/2026, 1:29:18 PM" [ref=e624]: 10d ago
+          - generic [ref=e625]: u/Terrible-Title-3603
+        - link "Mid-day update — Regarding First Trade" [ref=e626] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wgtzig/midday_update_regarding_first_trade/
+        - generic "Click to expand" [ref=e627] [cursor=pointer]: "A small mid-day update I wanted to share with y'all regarding our first trade. As you can see from the screenshots, if I had simply entered the original position and done nothing, the outcome could've looked very different. But this is exactly what I've been trying to demonstrate with this journal: An options strategy isn't just about the entry. The management matters just as much. When you have predefined adjustment rules and actually follow them, a position that starts moving against you doesn't necessarily have to end at the theoretical max loss. You can manage the exposure, reshape the payoff and potentially bring the trade back towards breakeven or even a profit. I'm not saying this will happen every time. If NIFTY had opened with a much larger gap — say around 2% — the situation could have been completely different. And obviously, there will be trades where the correct decision is simply to take the loss. But that's precisely what I want this journal to show. Those “-₹45k” numbers you see on the payoff screen are the theoretical max loss of the current structure at expiry. They don't automatically mean that's what I'm going to lose on the trade. The whole point is to manage the position before it gets there. Entry → observe → adjust according to predefined rules → manage risk → exit. That's what we're testing here. Let's see how far we can take this. 🦅"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e629]: 💬 0 seen
+        - generic [ref=e630]:
+          - link "Open ↗" [ref=e631] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wgtzig/midday_update_regarding_first_trade/
+          - button "Queue" [ref=e632] [cursor=pointer]
+          - button "Acted" [ref=e633] [cursor=pointer]
+          - button "Ignore" [ref=e634] [cursor=pointer]
+      - listitem [ref=e635]:
+        - generic [ref=e636]:
+          - generic [ref=e637]: r/BhartiyaStockMarket
+          - generic "9/15/2026, 8:36:55 AM" [ref=e638]: 10d ago
+          - generic [ref=e639]: u/Time-Alternative-964
+        - link "𝗠𝗢𝗥𝗘𝗣𝗘𝗡 𝗟𝗔𝗕 | 𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗗𝗲𝗰𝗼𝗱𝗲𝗱 - Morepen has spent years building scale in APIs + home diagnostics. Now, the next phase is about changing the quality of that revenue.𝟬𝟭 | 𝗔𝗣𝗜 - 𝗧𝗵𝗲 𝗖𝗼𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲!(i.redd.it)" [ref=e640] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgoh59/𝗠𝗢𝗥𝗘𝗣𝗘𝗡_𝗟𝗔𝗕_𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀_𝗗𝗲𝗰𝗼𝗱𝗲𝗱_morepen_has_spent/
+        - generic "Click to expand" [ref=e641] [cursor=pointer]: "𝗠𝗢𝗥𝗘𝗣𝗘𝗡 𝗟𝗔𝗕 | 𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗗𝗲𝗰𝗼𝗱𝗲𝗱:- - Morepen has spent years building scale in APIs + home diagnostics. Now, the next phase is about changing the quality of that revenue. 𝟬𝟭 | 𝗔𝗣𝗜 - 𝗧𝗵𝗲 𝗖𝗼𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲 - Morepen makes the active ingredient that actually goes inside medicines for allergy, asthma, cholesterol & diabetes. - Strong positions in Loratadine, Montelukast & Atorvastatin, with exports across 90+ countries. - But APIs remain exposed to pricing cycles + Chinese competition. 𝟬𝟮 | 𝗗𝗶𝗮𝗴𝗻𝗼𝘀𝘁𝗶𝗰𝘀 - 𝗧𝗵𝗲 𝗥𝗲𝗰𝘂𝗿𝗿𝗶𝗻𝗴 𝗟𝗮𝘆𝗲𝗿 - This business has different economics. - 20 Mn+ glucometers installed + 500 Mn test-strip annual capacity. - The glucometer builds the installed base. The test strip monetises it repeatedly. - More meters sold today can mean a larger recurring consumables pool tomorrow. 𝟬𝟯 | 𝗖𝗗𝗠𝗢 - 𝗧𝗵𝗲 𝗠𝗶𝘅 𝗖𝗵𝗮𝗻𝗴𝗲𝗿 - It is moving from selling APIs at market prices → manufacturing under contracted global pharma programmes. - First major validation: ₹825 Cr CDMO mandate ₹58 Cr dispatched in Q1 FY27 - Reactor capacity is also scaling: 535 KL (FY25) → 614 KL (FY27) → 1,200 KL by FY30. No Buy/Sell Recommendation https://x.com/selvaprathee/status/2099189324453654885?s=20"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e643]: 💬 0 seen
+        - generic [ref=e644]:
+          - link "Open ↗" [ref=e645] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgoh59/𝗠𝗢𝗥𝗘𝗣𝗘𝗡_𝗟𝗔𝗕_𝗕𝘂𝘀𝗶𝗻𝗲𝘀𝘀_𝗗𝗲𝗰𝗼𝗱𝗲𝗱_morepen_has_spent/
+          - button "Queue" [ref=e646] [cursor=pointer]
+          - button "Acted" [ref=e647] [cursor=pointer]
+          - button "Ignore" [ref=e648] [cursor=pointer]
+      - listitem [ref=e649]:
+        - generic [ref=e650]:
+          - generic [ref=e651]: r/BhartiyaStockMarket
+          - generic "9/15/2026, 8:29:36 AM" [ref=e652]: 10d ago
+          - generic [ref=e653]: u/Time-Alternative-964
+        - link "Peptides are emerging as one of the hottest categories in PharmaHere is a handy list of companies, what they do and their capability depth!(i.redd.it)" [ref=e654] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgobcl/peptides_are_emerging_as_one_of_the_hottest/
+        - generic "Click to expand" [ref=e655] [cursor=pointer]: https://x.com/Tijori1/status/2099547828204998929?s=20
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e657]: 💬 0 seen
+        - generic [ref=e658]:
+          - link "Open ↗" [ref=e659] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wgobcl/peptides_are_emerging_as_one_of_the_hottest/
+          - button "Queue" [ref=e660] [cursor=pointer]
+          - button "Acted" [ref=e661] [cursor=pointer]
+          - button "Ignore" [ref=e662] [cursor=pointer]
+      - listitem [ref=e663]:
+        - generic [ref=e664]:
+          - generic [ref=e665]: r/DalalStreetTalks
+          - generic "9/14/2026, 1:24:41 PM" [ref=e666]: 11d ago
+          - generic [ref=e667]: u/MarzipanFinancial517
+        - link "how and where to start commodity trading in India?" [ref=e668] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wfx35t/how_and_where_to_start_commodity_trading_in_india/
+        - generic "Click to expand" [ref=e669] [cursor=pointer]: ive traded equities for a while before and now Im looking to trade commodities, but I dont know how and where to begin, do i need to open mcx acc? I mainly want to trade in gold and silver contracts, I will also look into crude oil once Im comfortable in gold and silver, which commodity are you trading and which broker is best for commodity trading? Im currently using INDmoney
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e671]: 💬 0 seen
+        - generic [ref=e672]:
+          - link "Open ↗" [ref=e673] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wfx35t/how_and_where_to_start_commodity_trading_in_india/
+          - button "Queue" [ref=e674] [cursor=pointer]
+          - button "Acted" [ref=e675] [cursor=pointer]
+          - button "Ignore" [ref=e676] [cursor=pointer]
+      - listitem [ref=e677]:
+        - generic [ref=e678]:
+          - generic [ref=e679]: r/BhartiyaStockMarket
+          - generic "9/14/2026, 10:00:58 AM" [ref=e680]: 11d ago
+          - generic [ref=e681]: u/Time-Alternative-964
+        - link "गणपति बप्पा मोरिया 🙏🕉️(v.redd.it)" [ref=e682] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wfth07/गणपत_बपप_मरय/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e684]: 💬 0 seen
+        - generic [ref=e685]:
+          - link "Open ↗" [ref=e686] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wfth07/गणपत_बपप_मरय/
+          - button "Queue" [ref=e687] [cursor=pointer]
+          - button "Acted" [ref=e688] [cursor=pointer]
+          - button "Ignore" [ref=e689] [cursor=pointer]
+      - listitem [ref=e690]:
+        - generic [ref=e691]:
+          - generic [ref=e692]: r/BhartiyaStockMarket
+          - generic "9/13/2026, 11:48:56 PM" [ref=e693]: 11d ago
+          - generic [ref=e694]: u/PanicIllustrious8571
+        - link "Is IMC trading leaving Indian market making?" [ref=e695] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wffa4h/is_imc_trading_leaving_indian_market_making/
+        - generic "Click to expand" [ref=e696] [cursor=pointer]: Heard some rumour, can anyone confirm on this? Also since increase in STT, Prop margin increase and now this CAS effect, is the liquidity providers and HFT firm actually shutting indian market trading?
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e698]: 💬 0 seen
+        - generic [ref=e699]:
+          - link "Open ↗" [ref=e700] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wffa4h/is_imc_trading_leaving_indian_market_making/
+          - button "Queue" [ref=e701] [cursor=pointer]
+          - button "Acted" [ref=e702] [cursor=pointer]
+          - button "Ignore" [ref=e703] [cursor=pointer]
+      - listitem [ref=e704]:
+        - generic [ref=e705]:
+          - generic [ref=e706]: r/DalalStreetTalks
+          - generic "9/13/2026, 6:43:19 PM" [ref=e707]: 11d ago
+          - generic [ref=e708]: u/Terrible-Title-3603
+        - link "I don't want to just post my P&L. I want to show you how I manage an options strategy." [ref=e709] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wf7cvr/i_dont_want_to_just_post_my_pl_i_want_to_show_you/
+        - generic "Click to expand" [ref=e710] [cursor=pointer]: "I've been posting my NIFTY Iron Condor journey here day by day. But I realized I never really explained why I'm doing this. I'm not posting these trades to show off profits. I'm not trying to convince anyone that an Iron Condor is some magical strategy that can't lose. And I'm definitely not trying to become another guy on Reddit posting screenshots of green P&L and calling himself a trader. 😂 My actual goal is to build something around the process. I want to document a strategy from entry → management → adjustments → exit, including the ugly days. If NIFTY moves against me, you'll see it. If MTM goes -₹15k, you'll see it. If an adjustment is wrong, I'll show it. If the position recovers, you'll see why. And if the entire trade blows up, that will be part of the journal too. Because IMO, the most interesting part of options selling isn't simply: “Where should I enter an Iron Condor?” It's: What do you do AFTER you enter? How much room do you give the underlying? When do you actually adjust? When should you not adjust? How does IV expansion affect the position? How does Delta change? What happens when the market trends? What happens when it whipsaws? When does rolling make sense? When is taking a loss actually the correct decision? That's the stuff I want to learn and eventually help others understand. I'm also learning through this myself. I'm not claiming to have everything figured out. I'm basically turning one live trade into a public experiment. And hopefully, as the journal grows, people who are genuinely interested in learning options selling can follow along, ask questions, challenge my decisions, and we can learn from each other. Maybe eventually someone sees an adjustment I make and says: “Wait, why did you do that?” And instead of just answering “because I think NIFTY will go up”, we can actually break down the Greeks, payoff, probability, risk/reward and reasoning behind the decision. That's the kind of options content I want to build. Not signals. Not guaranteed returns. Not hindsight screenshots. Just real trades + real decisions + real consequences. I'll keep posting the journey. Let's see where this goes. 🦅"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e712]: 💬 0 seen
+        - generic [ref=e713]:
+          - link "Open ↗" [ref=e714] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wf7cvr/i_dont_want_to_just_post_my_pl_i_want_to_show_you/
+          - button "Queue" [ref=e715] [cursor=pointer]
+          - button "Acted" [ref=e716] [cursor=pointer]
+          - button "Ignore" [ref=e717] [cursor=pointer]
+      - listitem [ref=e718]:
+        - generic [ref=e719]:
+          - generic [ref=e720]: r/BhartiyaStockMarket
+          - generic "9/12/2026, 11:34:11 PM" [ref=e721]: 12d ago
+          - generic [ref=e722]: u/jod78998
+        - link "Suggest me some better MF to allocate(i.redd.it)" [ref=e723] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wejjtx/suggest_me_some_better_mf_to_allocate/
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e725]: 💬 0 seen
+        - generic [ref=e726]:
+          - link "Open ↗" [ref=e727] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/BhartiyaStockMarket/comments/1wejjtx/suggest_me_some_better_mf_to_allocate/
+          - button "Queue" [ref=e728] [cursor=pointer]
+          - button "Acted" [ref=e729] [cursor=pointer]
+          - button "Ignore" [ref=e730] [cursor=pointer]
+    - button "Load more" [ref=e731] [cursor=pointer]

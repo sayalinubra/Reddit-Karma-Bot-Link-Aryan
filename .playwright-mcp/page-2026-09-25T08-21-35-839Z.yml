@@ -1,0 +1,70 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]: Reddit Radar
+    - navigation [ref=e5]:
+      - button "Inbox 199" [ref=e732] [cursor=pointer]
+      - button "In queue 1" [active] [ref=e733] [cursor=pointer]
+      - button "Acted 0" [ref=e8] [cursor=pointer]
+      - button "Ignored 0" [ref=e9] [cursor=pointer]
+      - button "All 200" [ref=e10] [cursor=pointer]
+      - button "Settings" [ref=e11] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]: RSS · catching up (10 left)
+      - button "Refresh" [ref=e16] [cursor=pointer]
+      - button "🔕 Alerts off" [ref=e17] [cursor=pointer]
+  - generic [ref=e18]:
+    - generic [ref=e19]:
+      - searchbox "Search title, body, author…" [ref=e20]
+      - combobox "Posted within" [ref=e21]:
+        - option "Any time" [selected]
+        - option "Last 1h"
+        - option "Last 6h"
+        - option "Last 24h"
+        - option "Last 3 days"
+        - option "Last 7 days"
+      - combobox "Sort" [ref=e22]:
+        - option "Newest first" [selected]
+        - option "Hot (engagement / age)"
+        - option "Most comments"
+        - option "Most upvotes (needs API)" [disabled]
+        - option "Latest comment activity"
+        - option "Oldest first"
+        - option "Recently triaged"
+      - generic [ref=e23]:
+        - text: Min 💬
+        - spinbutton "Min 💬" [ref=e24]
+      - button "Reset" [ref=e25] [cursor=pointer]
+    - generic [ref=e26]:
+      - button "All subreddits" [ref=e27] [cursor=pointer]
+      - button "r/BhartiyaStockMarket" [ref=e28] [cursor=pointer]
+      - button "r/DalalStreetTalks" [ref=e29] [cursor=pointer]
+      - button "r/IndiaAlgoTrading" [ref=e30] [cursor=pointer]
+      - button "r/IndianStockMarket" [ref=e31] [cursor=pointer]
+      - button "r/IndianStocks" [ref=e32] [cursor=pointer]
+      - button "r/IndianStreetBets" [ref=e33] [cursor=pointer]
+      - button "r/IndianTradingBets" [ref=e34] [cursor=pointer]
+      - button "r/IndiaOptionsSelling" [ref=e35] [cursor=pointer]
+      - button "r/IndiaStockMarket" [ref=e36] [cursor=pointer]
+      - button "r/IndiaStreetBets" [ref=e37] [cursor=pointer]
+      - button "r/NSEbets" [ref=e38] [cursor=pointer]
+      - button "r/NSEBetsIndia" [ref=e39] [cursor=pointer]
+    - generic [ref=e40]:
+      - generic [ref=e41]: 1 post
+      - generic [ref=e42]: "keys: j/k move · o open · q queue · a acted · i ignore · u undo"
+    - list [ref=e43]:
+      - listitem [ref=e1410]:
+        - generic [ref=e1411]:
+          - generic [ref=e1412]: r/DalalStreetTalks
+          - generic "9/25/2026, 1:10:49 PM" [ref=e1413]: 40m ago
+          - generic [ref=e1414]: u/Gr8godz
+        - link "Stock Market Vs FD" [ref=e1415] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wpq5dy/stock_market_vs_fd/
+        - generic "Click to expand" [ref=e1416] [cursor=pointer]: "A rather humbling reality check for equity investors. Nifty returns: • 5 years: +28% → ~5.1% CAGR • 3 years: +16% → ~5.1% CAGR • 2 years: −13% → ~−6.7% CAGR All that while investors have endured volatility, uncertainty, endless analysis and, at times, a spectacular amount of mental stress. Meanwhile, during this period, an FD yielding around 7-8% p.a. simple interest could quietly compound/payout without the daily emotional roller coaster. The point isn't that FD is “better” than equity. The point is simpler: Risk and return don't always arrive together over every time horizon. Sometimes the humble FD deserves a little respect. 😅"
+        - generic "Comments seen by the tracker since the post appeared (RSS mode can't see exact totals)" [ref=e1418]: 💬 0 seen
+        - generic [ref=e1419]:
+          - link "Open ↗" [ref=e1420] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/DalalStreetTalks/comments/1wpq5dy/stock_market_vs_fd/
+          - button "Queue" [ref=e1421] [cursor=pointer]
+          - button "Acted" [ref=e1422] [cursor=pointer]
+          - button "Ignore" [ref=e1423] [cursor=pointer]
+          - button "↩ Inbox" [ref=e1424] [cursor=pointer]

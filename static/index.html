@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reddit Radar</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23ff5a1f'/><circle cx='16' cy='16' r='8' fill='none' stroke='white' stroke-width='2.5'/><circle cx='16' cy='16' r='2.5' fill='white'/></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>Reddit Radar</div>
+  <nav class="tabs" id="tabs">
+    <button data-view="inbox" class="active">Inbox <span class="count" data-count="inbox">0</span></button>
+    <button data-view="queue">In queue <span class="count" data-count="queue">0</span></button>
+    <button data-view="acted">Acted <span class="count" data-count="acted">0</span></button>
+    <button data-view="ignored">Ignored <span class="count" data-count="ignored">0</span></button>
+    <button data-view="all">All <span class="count" data-count="all">0</span></button>
+    <button data-view="settings">Settings</button>
+  </nav>
+  <div class="status" id="status">
+    <span class="pill" id="status-pill"><span class="led"></span><span id="status-text">connecting…</span></span>
+    <button class="ghost" id="poll-now" title="Fetch from Reddit now">Refresh</button>
+    <button class="ghost" id="notif-btn" title="Desktop notifications for new posts">🔕 Alerts off</button>
+  </div>
+</header>
+
+<section id="feed-view">
+  <div class="filters">
+    <input id="f-q" type="search" placeholder="Search title, body, author…">
+    <select id="f-since" title="Posted within">
+      <option value="">Any time</option>
+      <option value="1">Last 1h</option>
+      <option value="6">Last 6h</option>
+      <option value="24">Last 24h</option>
+      <option value="72">Last 3 days</option>
+      <option value="168">Last 7 days</option>
+    </select>
+    <select id="f-sort" title="Sort">
+      <option value="new">Newest first</option>
+      <option value="hot">Hot (engagement / age)</option>
+      <option value="comments">Most comments</option>
+      <option value="score" data-api>Most upvotes</option>
+      <option value="recent_activity">Latest comment activity</option>
+      <option value="old">Oldest first</option>
+      <option value="status_at">Recently triaged</option>
+    </select>
+    <label class="num">Min 💬 <input id="f-mincom" type="number" min="0" placeholder="0"></label>
+    <label class="num api-only">Min ⬆ <input id="f-minscore" type="number" min="0" placeholder="0"></label>
+    <button class="ghost" id="f-reset">Reset</button>
+  </div>
+  <div class="subchips" id="subchips"></div>
+
+  <button class="banner hidden" id="new-banner"></button>
+  <div class="meta-line"><span id="result-count"></span><span class="keys">keys: <b>j/k</b> move · <b>o</b> open · <b>q</b> queue · <b>a</b> acted · <b>i</b> ignore · <b>u</b> undo</span></div>
+  <ol class="posts" id="posts"></ol>
+  <div class="empty hidden" id="empty">Nothing here with these filters.</div>
+  <button class="more hidden" id="load-more">Load more</button>
+</section>
+
+<section id="settings-view" class="hidden">
+  <div class="card">
+    <h2>Subreddits</h2>
+    <form id="add-sub" class="add-sub">
+      <input id="new-sub" placeholder="Add subreddit, e.g. IndiaInvestments" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+    <table class="subs">
+      <thead><tr><th>Subreddit</th><th>Tracking</th><th>Health</th><th></th></tr></thead>
+      <tbody id="sub-rows"></tbody>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Data source</h2>
+    <div id="source-info"></div>
+  </div>
+</section>
+
+<div class="toast hidden" id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
